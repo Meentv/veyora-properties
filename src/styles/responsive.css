@@ -26,15 +26,15 @@
   .properties-grid { grid-template-columns: repeat(4, 1fr); gap: 22px; }
 }
 
-/* Navbar mobile */
-.nav-links { display: none; }
-.nav-actions-desktop { display: none; }
-.nav-menu-btn { display: inline-flex; }
+/* Navbar: mobile-first — hamburger only on phone, hidden on PC */
+.nav-links { display: none !important; }
+.nav-actions-desktop { display: none !important; }
+.nav-menu-btn { display: inline-flex !important; }
 
 @media (min-width: 980px) {
-  .nav-links { display: flex; }
-  .nav-actions-desktop { display: flex; }
-  .nav-menu-btn { display: none; }
+  .nav-links { display: flex !important; }
+  .nav-actions-desktop { display: flex !important; }
+  .nav-menu-btn { display: none !important; }
   .mobile-drawer { display: none !important; }
 }
 
