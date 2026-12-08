@@ -1,8 +1,4 @@
-/**
- * VEYORA Properties — Curated catalogue for viewing & enquiry.
- * Exactly 8 listings. International currencies: USD, GBP, EUR, NGN, AED.
- * Prices are numeric amounts with ISO currency codes, formatted via Intl.NumberFormat.
- */
+
 
 export const properties = [
   {

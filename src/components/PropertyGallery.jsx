@@ -8,7 +8,6 @@ export default function PropertyGallery({ images, title }) {
   const next = useCallback(() => setActive(a => (a + 1) % images.length), [images.length])
   const prev = useCallback(() => setActive(a => (a - 1 + images.length) % images.length), [images.length])
 
-  // Keyboard navigation for lightbox + when focused on gallery
   useEffect(() => {
     if (!lightbox) return
     const onKey = (e) => {
@@ -17,7 +16,6 @@ export default function PropertyGallery({ images, title }) {
       if (e.key === 'Escape') setLightbox(false)
     }
     window.addEventListener('keydown', onKey)
-    // Prevent background scroll
     const prevOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     return () => {
@@ -26,7 +24,6 @@ export default function PropertyGallery({ images, title }) {
     }
   }, [lightbox, next, prev])
 
-  // Reset active if images change (e.g., property switch)
   useEffect(() => setActive(0), [images])
 
   return (

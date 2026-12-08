@@ -110,7 +110,6 @@ export default function Navbar() {
         .badge-count.gold { background: var(--color-gold); }
         .filled { fill: currentColor; }
 
-        /* PC view: hamburger hidden — phone only (fixes circled bug) */
         .nav-menu-btn { display: inline-flex !important; }
         @media (min-width: 980px) {
           .nav-menu-btn { display: none !important; }

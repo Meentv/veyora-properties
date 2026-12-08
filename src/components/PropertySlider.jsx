@@ -16,8 +16,7 @@ export default function PropertySlider({ properties, title = 'Featured propertie
     const { scrollLeft, clientWidth, scrollWidth } = el
     setCanLeft(scrollLeft > 8)
     setCanRight(scrollLeft + clientWidth < scrollWidth - 8)
-    // active index from scroll position
-    const itemW = 336 // 320 card + 16 gap
+    const itemW = 336
     const idx = Math.round(scrollLeft / itemW)
     setActive(Math.max(0, Math.min(properties.length -1, idx)))
   }, [properties.length])
@@ -48,7 +47,6 @@ export default function PropertySlider({ properties, title = 'Featured propertie
     el.scrollBy({ left: dir === 'left' ? -delta : delta, behavior: 'smooth' })
   }
 
-  // autoplay with pause on hover / touch / interaction
   useEffect(() => {
     if (!autoPlay || paused) return
     autoRef.current = setInterval(() => {
@@ -61,7 +59,6 @@ export default function PropertySlider({ properties, title = 'Featured propertie
     return () => clearInterval(autoRef.current)
   }, [autoPlay, paused, properties])
 
-  // drag / swipe
   const drag = useRef({ x: 0, scroll: 0, dragging: false })
   const onPointerDown = (e) => {
     const el = scrollerRef.current

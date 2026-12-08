@@ -10,10 +10,6 @@ export function buildWhatsAppLink(property) {
     : 'Hello VEYORA Properties, I would like to enquire about your listings.'
 
   const encoded = encodeURIComponent(text)
-  if (!contactConfig.whatsappNumber) {
-    // Return base with text but indicate placeholder — consumer can disable / show notice
-    return `${base}?text=${encoded}`
-  }
   return `${base}?text=${encoded}`
 }
 
