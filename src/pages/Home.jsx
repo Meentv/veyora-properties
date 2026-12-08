@@ -31,7 +31,6 @@ export default function Home() {
 
   return (
     <div>
-      {/* HERO */}
       <section className="hero">
         <div className="container hero-grid">
           <div className="hero-copy">
@@ -76,7 +75,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CATEGORIES */}
       <section className="section section-light">
         <div className="container">
           <div className="section-head">
@@ -95,7 +93,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* FEATURED SLIDER */}
       <section className="section">
         <div className="container">
           <div className="section-head">
@@ -110,7 +107,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* COMPLETE COLLECTION — 4×2 GRID */}
       <section className="section section-light">
         <div className="container">
           <div className="section-head">
@@ -125,7 +121,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* WHY VEYORA */}
       <section id="how-it-works" className="section section-dark">
         <div className="container">
           <div className="eyebrow" style={{color:'var(--color-gold-light)'}}>WHY VEYORA</div>
@@ -150,7 +145,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ABOUT PREVIEW + CTA */}
       <section className="section">
         <div className="container two-col">
           <div className="about-preview">

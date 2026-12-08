@@ -1,5 +1,4 @@
 :root {
-  /* Light luxury — warm white & champagne brass */
   --color-forest: #1A1A18;
   --color-forest-light: #2B2B28;
   --color-forest-mid: #3A3835;
@@ -49,7 +48,6 @@
   --content-pad: 24px;
 }
 
-/* Dark mode — warm espresso dark */
 [data-theme="dark"] {
   --color-bg: #0F0E0C;
   --color-bg-soft: #1A1917;

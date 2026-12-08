@@ -1,7 +1,3 @@
-/**
- * Currency formatting — no conversion, just display.
- * Supports USD, GBP, EUR, NGN, AED as required.
- */
 const currencyLocales = {
   USD: 'en-US',
   GBP: 'en-GB',
