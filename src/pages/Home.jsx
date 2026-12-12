@@ -36,7 +36,7 @@ export default function Home() {
           <div className="hero-copy">
             <div className="eyebrow">VEYORA PROPERTIES · INTERNATIONAL</div>
             <h1>A better place<br/>to belong.</h1>
-            <p>Discover exceptional homes across Dubai, London, Lagos, Los Angeles, Barcelona, Paris and Austin. Thoughtfully curated, beautifully photographed and available for private viewing.</p>
+            <p>Homes in Dubai, London, Lagos, Los Angeles, Barcelona, Paris and Austin. Each property presented with full photography and available for private viewing by appointment.</p>
 
             <form className="hero-search" onSubmit={submitSearch}>
               <SearchBar value={q} onChange={onSearch} placeholder="Search by city, area or property name…" />
@@ -56,10 +56,10 @@ export default function Home() {
 
           <div className="hero-visual">
             <div className="hero-image-card">
-              <img src={heroProperty.images[0]} alt={`${heroProperty.title} — featured property in ${heroProperty.location.city}`} width={640} height={480} loading="eager" />
+              <img src={heroProperty.images[0]} alt={`${heroProperty.title} - featured property in ${heroProperty.location.city}`} width={640} height={480} loading="eager" />
               <div className="hero-image-overlay">
                 <div className="overlay-card">
-                  <div className="overlay-eyebrow">Featured — {heroProperty.location.area}</div>
+                  <div className="overlay-eyebrow">Featured - {heroProperty.location.area}</div>
                   <div className="overlay-title">{heroProperty.title}</div>
                   <div className="overlay-price">{formatPrice(heroProperty.price, heroProperty.currency)} · {heroProperty.listingType === 'sale' ? 'For Sale' : 'For Rent'}</div>
                   <Link to={`/properties/${heroProperty.id}`} className="btn btn-white btn-sm">View Details <ArrowRight size={14}/></Link>
@@ -99,11 +99,11 @@ export default function Home() {
             <div>
               <div className="eyebrow">HANDPICKED</div>
               <h2 className="heading-serif">Featured properties</h2>
-              <p className="section-desc">Swipe or use the arrows to explore our featured selection.</p>
+              <p className="section-desc">A selection of featured homes.</p>
             </div>
             <Link to="/properties" className="btn btn-primary btn-sm">View catalogue</Link>
           </div>
-          <PropertySlider properties={featured} title="Featured — slide through" />
+          <PropertySlider properties={featured} title="Featured - slide through" />
         </div>
       </section>
 
@@ -113,7 +113,7 @@ export default function Home() {
             <div>
               <div className="eyebrow">OUR COLLECTION</div>
               <h2 className="heading-serif">Explore all properties</h2>
-              <p className="section-desc">Eight homes across six countries — presented in a refined 4 × 2 gallery.</p>
+              <p className="section-desc">Eight homes across six countries.</p>
             </div>
             <Link to="/properties" className="btn btn-outline btn-sm">Open full catalogue <ArrowRight size={14}/></Link>
           </div>
@@ -121,25 +121,25 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="how-it-works" className="section section-dark">
+      <section id="how-it-works" className="section" style={{background:'#0F0E0C'}}>
         <div className="container">
-          <div className="eyebrow" style={{color:'var(--color-gold-light)'}}>WHY VEYORA</div>
-          <h2 className="heading-serif heading-serif-light" style={{marginTop:6}}>Calm, premium, and international</h2>
+          <div className="eyebrow" style={{color:'var(--color-gold)'}}>WHY VEYORA</div>
+          <h2 className="heading-serif" style={{marginTop:6, color:'white'}}>Private, considered, international</h2>
           <div className="why-grid">
             <div className="why-card">
               <Globe size={20}/>
-              <h3>International by design</h3>
-              <p>Listings across UAE, UK, Nigeria, USA, Spain and France — each priced in its local currency and presented without hidden conversion.</p>
+              <h3>International</h3>
+              <p>Homes across the UAE, UK, Nigeria, USA, Spain and France. Priced in local currency, with no hidden conversion.</p>
             </div>
             <div className="why-card">
               <ShieldCheck size={20}/>
-              <h3>Direct enquiries</h3>
-              <p>Every property offers a clear next step — WhatsApp, email or a viewing request — so you connect directly with our team.</p>
+              <h3>Direct access</h3>
+              <p>Enquire by WhatsApp, email or viewing request. You speak directly with our team.</p>
             </div>
             <div className="why-card">
               <Award size={20}/>
-              <h3>Photography first</h3>
-              <p>Each home has its own coherent gallery — exterior, living room, kitchen, bedrooms and distinctive feature — to help you truly envisage the space.</p>
+              <h3>Complete photography</h3>
+              <p>Every home includes exterior, living spaces, kitchen, bedrooms and signature detail.</p>
             </div>
           </div>
         </div>
@@ -150,13 +150,13 @@ export default function Home() {
           <div className="about-preview">
             <div className="eyebrow">ABOUT VEYORA</div>
             <h2 className="heading-serif">We help you find where you belong.</h2>
-            <p>VEYORA Properties is a boutique discovery platform for buyers, renters and investors seeking clarity over clutter. We present a compact, considered collection with thoughtful presentation, generous photography and attentive service.</p>
-            <p className="muted">Our commitment is to curation, transparency and responsive guidance at every step.</p>
+            <p>VEYORA Properties presents a small collection of homes for buyers, renters and investors. Each listing is shown with full photography and clear details.</p>
+            <p className="muted">Private viewings by appointment. We respond promptly to every enquiry.</p>
             <Link to="/about" className="btn btn-outline">Learn more about us <ArrowRight size={14}/></Link>
           </div>
           <div className="cta-card">
             <h3>Ready to enquire?</h3>
-            <p>Each listing provides direct contact options and a viewing request form. Our team responds promptly to arrange viewings and answer questions.</p>
+            <p>Enquire directly on any listing. Viewings arranged by appointment.</p>
             <div className="cta-actions">
               <Link to="/properties" className="btn btn-primary">Browse all properties</Link>
               <Link to="/contact" className="btn btn-outline" style={{color:'white', borderColor:'rgba(255,255,255,0.5)'}}>Contact us</Link>
@@ -208,7 +208,7 @@ export default function Home() {
 
         .why-grid { display:grid; gap:16px; margin-top:20px; grid-template-columns:1fr; }
         @media(min-width:800px){ .why-grid{ grid-template-columns: repeat(3,1fr);} }
-        .why-card { background: #2B2B28; border:1px solid #3A3835; border-radius: var(--radius-lg); padding:18px; }
+        .why-card { background: #141210; border:1px solid #2E2C29; border-radius: var(--radius-lg); padding:18px; }
         .why-card h3 { color:white; margin:10px 0 6px; font-size:16px; }
         .why-card p { color:#b9c7c5; font-size:13px; line-height:1.6; margin:0; }
         .why-card svg { color: var(--color-gold); }
@@ -217,7 +217,8 @@ export default function Home() {
         .about-preview p { color: var(--color-muted); font-size:14px; line-height:1.7; }
         .about-preview .muted { color:#8a8a8a; }
         .cta-card {
-          background: var(--color-forest); color: white;
+          background: #0F0E0C; color: white;
+          border:1px solid #2E2C29;
           border-radius: var(--radius-xl); padding:22px;
         }
         .cta-card h3 { margin:0 0 8px; font-family: var(--font-serif); font-size:20px; color:white; }

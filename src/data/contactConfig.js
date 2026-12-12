@@ -10,7 +10,7 @@ export const contactConfig = {
   email: 'alameenahmed588@gmail.com',
   emailDisplay: 'alameenahmed588@gmail.com',
 
-  address: 'Lagos, Nigeria — viewings by appointment',
+  address: 'Lagos, Nigeria - viewings by appointment',
   officeHours: 'Mon – Sat: 9:00 – 18:00 · Sun: Closed',
 
   instagram: '',

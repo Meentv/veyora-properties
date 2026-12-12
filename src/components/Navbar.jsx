@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link, NavLink, useNavigate } from 'react-router-dom'
-import { Menu, X, Heart, Scale, Search, Phone, Mail, Sun, Moon } from 'lucide-react'
+import { Menu, X, Heart, Scale, Sun, Moon, Phone, Mail } from 'lucide-react'
 import { useFavorites } from '../context/FavoritesContext'
 import { useCompare } from '../context/CompareContext'
 import { useTheme } from '../context/ThemeContext'
@@ -62,7 +62,9 @@ export default function Navbar() {
               <Link to="/favorites" onClick={() => setOpen(false)} className="btn btn-outline" style={{width:'100%'}}><Heart size={16}/> Favourites {favCount?`(${favCount})`:''}</Link>
               <Link to="/contact" onClick={() => setOpen(false)} className="btn btn-primary" style={{width:'100%'}}>Enquire</Link>
             </div>
-            <button onClick={toggle} className="btn btn-outline theme-toggle-mobile">{theme==='light' ? <Moon size={14}/> : <Sun size={14}/>} {theme==='light' ? 'Dark mode' : 'Light mode'} (auto day/night)</button>
+            <button onClick={toggle} className="btn btn-outline theme-toggle-mobile">
+              {theme==='light' ? <Moon size={14}/> : <Sun size={14}/>} {theme==='light' ? 'Dark mode' : 'Light mode'}
+            </button>
             <div className="mobile-contact">
               <a href={`mailto:${contactConfig.email}`}><Mail size={14}/> {contactConfig.email}</a>
               <a href={`tel:${contactConfig.phoneE164}`}><Phone size={14}/> {contactConfig.phoneDisplay}</a>
@@ -103,11 +105,12 @@ export default function Navbar() {
         .icon-btn:hover { border-color: var(--color-forest); }
         .badge-count {
           position:absolute; top:-6px; right:-6px;
-          background: var(--color-forest); color: white;
+          background: #1A1A18; color: white;
           font-size:10px; font-weight:700; min-width:18px; height:18px; padding:0 5px;
           border-radius:999px; display:grid; place-items:center; line-height:1;
         }
-        .badge-count.gold { background: var(--color-gold); }
+        [data-theme="dark"] .badge-count { background: #C9A86A; color: #0F0E0C; }
+        .badge-count.gold { background: var(--color-gold); color: #0F0E0C; }
         .filled { fill: currentColor; }
 
         .nav-menu-btn { display: inline-flex !important; }
@@ -118,14 +121,31 @@ export default function Navbar() {
         .mobile-drawer {
           border-top:1px solid var(--color-border);
           background: var(--color-card);
-          padding: 16px 0 20px;
+          padding: 16px 0 24px;
         }
-        .mobile-drawer .theme-toggle-mobile { margin-top:10px; width:100%; justify-content:center; }
         .mobile-drawer-inner { display:flex; flex-direction:column; gap:2px; }
-        .mobile-drawer-inner a { padding:12px 0; font-weight:500; border-bottom:1px solid #f0ece3; min-height:44px; display:flex; align-items:center; }
-        .mobile-actions { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:8px; }
-        .mobile-contact { display:flex; flex-direction:column; gap:8px; font-size:13px; color:var(--color-muted); margin-top:12px; padding-top:12px; border-top:1px solid var(--color-border); }
-        .mobile-contact a { display:flex; gap:8px; align-items:center; padding:0; border:none; color:var(--color-forest); font-weight:500; }
+        .mobile-drawer-inner a {
+          padding:14px 0; font-weight:500; font-size:15px;
+          border-bottom:1px solid var(--color-border);
+          min-height:44px; display:flex; align-items:center;
+          color: var(--color-text);
+        }
+        .mobile-drawer-inner a:hover { color: var(--color-forest); }
+        .mobile-drawer-inner .nav-link-active { color: var(--color-forest); }
+        .mobile-actions { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px; }
+        .mobile-drawer .theme-toggle-mobile {
+          margin-top:12px; width:100%; justify-content:center;
+          border-color: var(--color-border); color: var(--color-text);
+        }
+        .mobile-contact {
+          display:flex; flex-direction:column; gap:10px; font-size:13px;
+          color: var(--color-muted); margin-top:16px; padding-top:16px;
+          border-top:1px solid var(--color-border);
+        }
+        .mobile-contact a {
+          display:flex; gap:8px; align-items:center; padding:0; border:none;
+          color: var(--color-forest); font-weight:500; font-size:13px;
+        }
       `}</style>
     </header>
   )

@@ -139,7 +139,7 @@ export default function PropertySlider({ properties, title = 'Featured propertie
 
       <div className="pslider-hint">
         <span className="hint-line" />
-        <span>Drag, swipe or use arrows — {properties.length} homes</span>
+        <span>Drag, swipe or use arrows - {properties.length} homes</span>
         <span className="hint-line" />
       </div>
 

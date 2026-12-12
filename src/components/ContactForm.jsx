@@ -52,13 +52,13 @@ export default function ContactForm({ property }) {
         return
       } catch (err) {
         setStatus('error')
-        setStatusMessage(`We could not send your enquiry just now. Please contact us directly via WhatsApp or email — your message was not sent.`)
+        setStatusMessage(`We could not send your enquiry just now. Please contact us directly via WhatsApp or email - your message was not sent.`)
         return
       }
     }
 
     setStatus('error')
-    setStatusMessage(`Thank you, ${form.name.split(' ')[0] || 'there'} — your enquiry has been prepared but requires direct contact for delivery. Please reach us via WhatsApp on ${contactConfig.phoneDisplay} or email at ${contactConfig.email} for the fastest response.`)
+    setStatusMessage(`Thank you, ${form.name.split(' ')[0] || 'there'} - your enquiry has been prepared but requires direct contact for delivery. Please reach us via WhatsApp on ${contactConfig.phoneDisplay} or email at ${contactConfig.email} for the fastest response.`)
   }
 
   return (

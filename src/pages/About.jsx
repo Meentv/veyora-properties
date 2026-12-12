@@ -7,7 +7,7 @@ export default function About(){
       <div className="container" style={{padding:'32px 0 18px'}}>
         <div className="eyebrow">ABOUT VEYORA</div>
         <h1 className="heading-serif">A better place to belong.</h1>
-        <p style={{maxWidth:720, color:'var(--color-muted)', lineHeight:1.7}}>VEYORA Properties is a premium international discovery platform. We make finding a home calmer, clearer and more personal — whether you are buying, renting or investing across borders.</p>
+        <p style={{maxWidth:720, color:'var(--color-muted)', lineHeight:1.7}}>VEYORA Properties is a private platform for finding homes internationally. We work with buyers, renters and investors across borders.</p>
       </div>
 
       <section className="section section-light">
@@ -15,8 +15,8 @@ export default function About(){
           <div className="two-col">
             <div>
               <h2 className="heading-serif">Our story</h2>
-              <p style={{color:'var(--color-muted)', lineHeight:1.7, fontSize:14}}>We present a carefully curated collection of homes across Dubai, London, Lagos, Los Angeles, Barcelona, Paris and Austin — each with detailed photography and transparent information. Every enquiry connects you directly with our team to arrange viewings and answer questions.</p>
-              <p style={{color:'var(--color-muted)', lineHeight:1.7, fontSize:14}}>We believe in quality over quantity: fewer listings, presented with care, so you can make decisions with confidence.</p>
+              <p style={{color:'var(--color-muted)', lineHeight:1.7, fontSize:14}}>A focused collection of homes across Dubai, London, Lagos, Los Angeles, Barcelona, Paris and Austin. Each listing includes full photography and clear details.</p>
+              <p style={{color:'var(--color-muted)', lineHeight:1.7, fontSize:14}}>Fewer listings, presented well. You enquire directly, and we arrange viewings.</p>
             </div>
             <div style={{background:'var(--color-white)', border:'1px solid var(--color-border)', borderRadius:16, padding:20}}>
               <h3 style={{margin:'0 0 10px', color:'var(--color-forest)'}}>At a glance</h3>
@@ -24,7 +24,7 @@ export default function About(){
                 <div className="stat"><strong>8</strong><span>Exclusive listings</span></div>
                 <div className="stat"><strong>6</strong><span>Countries</span></div>
                 <div className="stat"><strong>5</strong><span>Currencies</span></div>
-                <div className="stat"><strong>24/7</strong><span>Enquiries</span></div>
+                <div className="stat"><strong>By appt</strong><span>Viewings</span></div>
               </div>
               <p style={{fontSize:12, color:'var(--color-muted)', marginTop:14}}>Viewings by appointment. Contact us to arrange your visit.</p>
             </div>
@@ -36,10 +36,10 @@ export default function About(){
         <div className="container">
           <h2 className="heading-serif">Mission, Vision & Values</h2>
           <div className="values-grid">
-            <div className="value-card"><Compass size={18}/><h3>Mission</h3><p>To help people find where they belong with clarity and care — connecting discerning buyers and renters to homes presented honestly, with exceptional photography and attentive service.</p></div>
-            <div className="value-card"><Eye size={18}/><h3>Vision</h3><p>A trusted international address for property discovery: premium yet welcoming, global yet locally informed. A place where presentation respects both home and seeker.</p></div>
-            <div className="value-card"><Heart size={18}/><h3>Integrity</h3><p>We present each home as it is, with accurate details and clear availability. We value transparency over embellishment.</p></div>
-            <div className="value-card"><Users size={18}/><h3>Service</h3><p>Human first. Every listing offers direct enquiry, comparison and saved favourites, so decisions are unhurried and well-informed.</p></div>
+            <div className="value-card"><Compass size={18}/><h3>Mission</h3><p>To help people find where they belong. Serious homes, presented honestly.</p></div>
+            <div className="value-card"><Eye size={18}/><h3>Vision</h3><p>A private address for property discovery. Premium, yet welcoming. Global, yet locally informed.</p></div>
+            <div className="value-card"><Heart size={18}/><h3>Integrity</h3><p>Accurate details and clear availability. No embellishment.</p></div>
+            <div className="value-card"><Users size={18}/><h3>Service</h3><p>Direct enquiry, saved favourites and comparison. Decisions at your pace.</p></div>
           </div>
 
           <div className="cta-strip">

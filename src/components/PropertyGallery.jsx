@@ -31,7 +31,7 @@ export default function PropertyGallery({ images, title }) {
       <div className="gallery-main" role="region" aria-label={`${title} gallery`}>
         <img
           src={images[active]}
-          alt={`${title} — view ${active+1} of ${images.length}: ${images[active].split('/').pop().replace('.jpg','').replace(/-/g,' ')}`}
+          alt={`${title} - view ${active+1} of ${images.length}: ${images[active].split('/').pop().replace('.jpg','').replace(/-/g,' ')}`}
           width={900}
           height={600}
           loading="eager"
@@ -40,7 +40,7 @@ export default function PropertyGallery({ images, title }) {
         />
         <button className="gallery-nav prev" onClick={prev} aria-label="Previous image"><ChevronLeft size={20}/></button>
         <button className="gallery-nav next" onClick={next} aria-label="Next image"><ChevronRight size={20}/></button>
-        <button className="gallery-expand" onClick={()=>setLightbox(true)} aria-label="Open lightbox — enlarged view"><Expand size={16}/> View</button>
+        <button className="gallery-expand" onClick={()=>setLightbox(true)} aria-label="Open lightbox - enlarged view"><Expand size={16}/> View</button>
         <div className="gallery-count" aria-live="polite">{active+1} / {images.length}</div>
       </div>
 
@@ -51,16 +51,16 @@ export default function PropertyGallery({ images, title }) {
           </button>
         ))}
       </div>
-      <div className="gallery-hint">All {images.length} photos depict the same property — {title}. No title cards or stock placeholders in this gallery.</div>
+      <div className="gallery-hint">All {images.length} photos depict the same property - {title}. No title cards or stock placeholders in this gallery.</div>
 
       {lightbox && (
         <div className="lightbox" role="dialog" aria-modal="true" aria-label={`${title} lightbox`} onClick={()=>setLightbox(false)}>
           <div className="lightbox-inner" onClick={e=>e.stopPropagation()}>
             <button className="lightbox-close" onClick={()=>setLightbox(false)} aria-label="Close lightbox"><X size={20}/></button>
-            <img src={images[active]} alt={`${title} — enlarged view ${active+1} of ${images.length}`} loading="eager" onError={e=>e.currentTarget.src='/images/placeholder.jpg'} />
+            <img src={images[active]} alt={`${title} - enlarged view ${active+1} of ${images.length}`} loading="eager" onError={e=>e.currentTarget.src='/images/placeholder.jpg'} />
             <button className="lb-nav prev" onClick={prev} aria-label="Previous"><ChevronLeft size={24}/></button>
             <button className="lb-nav next" onClick={next} aria-label="Next"><ChevronRight size={24}/></button>
-            <div className="lb-count">{active+1} / {images.length} — {title}</div>
+            <div className="lb-count">{active+1} / {images.length} - {title}</div>
             <div className="lb-thumbs" role="tablist" aria-label="Lightbox thumbnails">
               {images.map((s,i)=>(
                 <button key={s} role="tab" aria-selected={i===active} aria-label={`Image ${i+1}`} className={i===active?'on':''} onClick={()=>setActive(i)}><img src={s} alt="" loading="lazy" onError={e=>e.currentTarget.src='/images/placeholder.jpg'} /></button>
