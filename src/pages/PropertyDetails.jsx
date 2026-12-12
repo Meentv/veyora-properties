@@ -291,7 +291,7 @@ export default function PropertyDetails() {
         .details-section h3 { font-size: clamp(14px, 3vw, 15px); display:flex; align-items:center; gap: 6px; flex-wrap: wrap; }
         .lead { color: var(--color-charcoal); line-height:1.7; font-size:14px; overflow-wrap: break-word; }
 
-        .specs-table { border:1px solid var(--color-border); border-radius:12px; overflow:hidden; background: white; overflow-x: auto; }
+        .specs-table { border:1px solid var(--color-border); border-radius:12px; overflow:hidden; background: var(--color-card); overflow-x: auto; }
         .specs-row { display:flex; justify-content:space-between; gap:12px; padding:10px 14px; border-bottom:1px solid var(--color-border); font-size:13px; flex-wrap: wrap; }
         .specs-row:last-child { border:none; }
         .specs-row span { color: var(--color-muted); flex-shrink: 0; }
@@ -305,11 +305,11 @@ export default function PropertyDetails() {
         .amenity-chips { display:flex; flex-wrap:wrap; gap:8px; }
         .amenity-chips .chip { background: var(--color-ivory); border:1px solid var(--color-border); padding:7px 12px; border-radius:999px; font-size:13px; max-width: 100%; overflow-wrap: break-word; }
 
-        .floorplan-card { border:1px solid var(--color-border); border-radius:12px; overflow:hidden; background: white; }
+        .floorplan-card { border:1px solid var(--color-border); border-radius:12px; overflow:hidden; background: var(--color-card); }
         .floorplan-visual { padding: clamp(12px, 3vw, 16px); background: var(--color-ivory); }
         .floorplan-grid { display:grid; grid-template-columns: 1.6fr 1fr; gap:8px; }
         @media(max-width: 520px){ .floorplan-grid { grid-template-columns: 1fr; } }
-        .fp-room { background: white; border:1px solid var(--color-border); border-radius:8px; padding:12px; display:flex; flex-direction:column; gap:4px; min-height:68px; min-width: 0; }
+        .fp-room { background: var(--color-card); border:1px solid var(--color-border); border-radius:8px; padding:12px; display:flex; flex-direction:column; gap:4px; min-height:68px; min-width: 0; }
         .fp-room.living { grid-row: span 1; background: var(--color-forest); color: white; border-color: var(--color-forest); }
         .fp-room.living span, .fp-room.living small { color: white; }
         .fp-room span { font-weight:600; font-size:13px; color: var(--color-forest); }

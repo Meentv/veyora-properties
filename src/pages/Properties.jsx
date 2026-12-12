@@ -157,11 +157,11 @@ export default function Properties() {
         @media(min-width:980px){ .filter-col{ display:block; } .mobile-only{ display:none !important; } }
 
         .compare-table-wrap { margin-top:18px; overflow-x:auto; -webkit-overflow-scrolling: touch; }
-        .compare-table { border:1px solid var(--color-border); border-radius:12px; overflow:hidden; background:white; }
+        .compare-table { border:1px solid var(--color-border); border-radius:12px; overflow:hidden; background: var(--color-card); }
         .compare-table table { width:100%; border-collapse:collapse; min-width:520px; }
         .compare-table th, .compare-table td { padding:12px 14px; border-bottom:1px solid var(--color-border); text-align:left; font-size:14px; }
         .compare-table th { background: var(--color-ivory); font-weight:600; color: var(--color-forest); }
-        .compare-table td:first-child { font-weight:600; color: var(--color-forest); background:#fcfaf7; width:140px; }
+        .compare-table td:first-child { font-weight:600; color: var(--color-forest); background: var(--color-ivory); width:140px; }
 
         @media(max-width: 640px){
           .page-head h1 { font-size: 24px; }
