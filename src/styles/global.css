@@ -86,13 +86,13 @@ input, select, textarea { font: inherit; }
 }
 .btn-primary {
   background: var(--color-forest);
-  color: var(--color-white);
+  color: #FFFFFF;
   border-color: var(--color-forest);
 }
 .btn-primary:hover { background: var(--color-forest-light); }
 .btn-gold {
   background: var(--color-gold);
-  color: var(--color-white);
+  color: #FFFFFF;
   border-color: var(--color-gold);
 }
 .btn-gold:hover { background: var(--color-gold-dark); border-color: var(--color-gold-dark); }

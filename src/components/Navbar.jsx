@@ -60,7 +60,7 @@ export default function Navbar() {
             <NavLink to="/contact" onClick={() => setOpen(false)}>Contact</NavLink>
             <div className="mobile-actions">
               <Link to="/favorites" onClick={() => setOpen(false)} className="btn btn-outline" style={{width:'100%'}}><Heart size={16}/> Favourites {favCount?`(${favCount})`:''}</Link>
-              <Link to="/contact" onClick={() => setOpen(false)} className="btn btn-primary" style={{width:'100%'}}>Enquire</Link>
+              <Link to="/contact" onClick={() => setOpen(false)} className="btn btn-primary" style={{width:'100%', color:'white'}}>Enquire</Link>
             </div>
             <button onClick={toggle} className="btn btn-outline theme-toggle-mobile">
               {theme==='light' ? <Moon size={14}/> : <Sun size={14}/>} {theme==='light' ? 'Dark mode' : 'Light mode'}
