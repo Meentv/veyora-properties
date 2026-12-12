@@ -60,7 +60,7 @@ function MortgageCalculator({ price, currency, isRent }) {
         <span>Est. monthly</span>
         <strong>{formatPrice(Math.round(monthly), currency)}/mo</strong>
       </div>
-      <div className="calc-note"><Info size={12}/> For information only — not a loan offer. Use a licensed lender for approval. Estimates use the listed {currency} price without conversion.</div>
+      <div className="calc-note"><Info size={12}/> For information only - not a loan offer. Use a licensed lender for approval. Estimates use the listed {currency} price without conversion.</div>
     </div>
   )
 }
@@ -94,7 +94,7 @@ export default function PropertyDetails() {
   const handleShare = async () => {
     const url = window.location.href
     if (navigator.share) {
-      try { await navigator.share({ title: property.title, text: `${property.title} — ${property.location.city}`, url })} catch {}
+      try { await navigator.share({ title: property.title, text: `${property.title} - ${property.location.city}`, url })} catch {}
     } else {
       await navigator.clipboard.writeText(url)
       alert('Link copied to clipboard!')
@@ -156,7 +156,7 @@ export default function PropertyDetails() {
                 <div className="specs-row"><span>Furnishing</span><strong style={{textTransform:'capitalize'}}>{property.furnishing}</strong></div>
                 <div className="specs-row"><span>Year built</span><strong>{property.yearBuilt}</strong></div>
                 <div className="specs-row"><span>Availability</span><strong style={{textTransform:'capitalize'}}>{property.availability}</strong></div>
-                <div className="specs-row"><span>Price</span><strong>{formatPrice(property.price, property.currency)} {isRent?'/ month':''} — {property.currency}</strong></div>
+                <div className="specs-row"><span>Price</span><strong>{formatPrice(property.price, property.currency)} {isRent?'/ month':''} - {property.currency}</strong></div>
               </div>
             </div>
 
@@ -186,7 +186,7 @@ export default function PropertyDetails() {
                     <div className="fp-room outdoor"><span>Outdoor</span><small>Terrace / Garden</small></div>
                     <div className="fp-room other"><span>Other</span><small>{property.areaSqm} m² total</small></div>
                   </div>
-                  <div className="floorplan-note">Illustrative layout — not to scale and not a supplied architectural drawing. Enquire for the full plan.</div>
+                  <div className="floorplan-note">Illustrative layout - not to scale and not a supplied architectural drawing. Enquire for the full plan.</div>
                 </div>
                 <div className="floorplan-meta">
                   <div><strong>{property.areaSqm} m²</strong><span>Total area</span></div>
@@ -240,7 +240,7 @@ export default function PropertyDetails() {
           <aside className="details-side">
             <div className="enquiry-card">
               <h3>Enquire about this home</h3>
-              <p>Reference <strong>{property.id}</strong> — {formatPrice(property.price, property.currency)} {isRent?'/mo':''} · {property.location.city}</p>
+              <p>Reference <strong>{property.id}</strong> - {formatPrice(property.price, property.currency)} {isRent?'/mo':''} · {property.location.city}</p>
               <div className="enquiry-actions">
                 <a href={waLink} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{width:'100%'}}><MessageCircle size={16}/> WhatsApp enquiry</a>
                 {telLink && <a href={telLink} className="btn btn-outline" style={{width:'100%'}}><Phone size={16}/> Call {contactConfig.phoneDisplay}</a>}

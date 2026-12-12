@@ -10,7 +10,7 @@ export default function Footer() {
           <img src="/logo.svg" alt="VEYORA Properties" width="180" height="40" className="footer-logo-img" />
           <p className="footer-tagline">A better place to belong.</p>
           <p className="footer-desc">
-            Premium international properties — curated for discerning buyers and renters. Arrange a private viewing with our team.
+            Premium international properties - curated for discerning buyers and renters. Arrange a private viewing with our team.
           </p>
           <div className="footer-legal">© {new Date().getFullYear()} VEYORA Properties. All rights reserved.</div>
         </div>
@@ -42,7 +42,7 @@ export default function Footer() {
 
       <style>{`
         .footer {
-          background: var(--color-forest);
+          background: #0F0E0C;
           color: #dfe6e2;
           padding: 48px 0 28px;
           margin-top: 48px;

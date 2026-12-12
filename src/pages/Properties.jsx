@@ -30,7 +30,7 @@ export default function Properties() {
   useEffect(()=>{ if(initialType!=='all') setFilters(f=>({...f, propertyType: initialType})) },[initialType])
   useEffect(()=>{ if(initialSearch) setSearch(initialSearch) },[initialSearch])
 
-  const locations = useMemo(()=> [...new Set(properties.map(p=> `${p.location.city} — ${p.location.area}`))].sort(),[])
+  const locations = useMemo(()=> [...new Set(properties.map(p=> `${p.location.city} - ${p.location.area}`))].sort(),[])
   const propertyTypes = useMemo(()=> [...new Set(properties.map(p=>p.propertyType))].sort(),[])
 
   const filtered = useMemo(()=>{
@@ -49,7 +49,7 @@ export default function Properties() {
     }
     if (filters.listingType !== 'all') res = res.filter(p=>p.listingType===filters.listingType)
     if (filters.propertyType !== 'all') res = res.filter(p=>p.propertyType===filters.propertyType)
-    if (filters.location !== 'all') res = res.filter(p=> `${p.location.city} — ${p.location.area}`===filters.location)
+    if (filters.location !== 'all') res = res.filter(p=> `${p.location.city} - ${p.location.area}`===filters.location)
     if (filters.minPrice) res = res.filter(p=>p.price >= Number(filters.minPrice))
     if (filters.maxPrice) res = res.filter(p=>p.price <= Number(filters.maxPrice))
     if (filters.minBeds) res = res.filter(p=>p.bedrooms >= Number(filters.minBeds))
@@ -81,7 +81,7 @@ export default function Properties() {
           <div>
             <div className="eyebrow">OUR COLLECTION</div>
             <h1 className="heading-serif">All properties</h1>
-            <p>Eight exclusive homes across six countries — displayed in a 4 × 2 gallery on large screens and adapting gracefully to tablet and mobile.</p>
+            <p>Eight homes across six countries.</p>
           </div>
           <div className="page-head-actions">
             <div className="head-search">
@@ -93,7 +93,7 @@ export default function Properties() {
 
         <div className="results-bar">
           <span><strong>{filtered.length}</strong> {filtered.length===1?'property':'properties'} {search && <>for “{search}”</>}</span>
-          {compareIds.length>=2 && <span className="compare-hint">Compare {compareIds.length} selected — see table below</span>}
+          {compareIds.length>=2 && <span className="compare-hint">Compare {compareIds.length} selected - see table below</span>}
         </div>
 
         <div className="filter-layout">

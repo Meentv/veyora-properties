@@ -19,7 +19,7 @@ export default function PropertyCard({ property }) {
         <Link to={`/properties/${property.id}`} aria-label={`View ${property.title}`}>
           <img
             src={cover}
-            alt={`${property.title} — ${property.propertyType} in ${property.location.city}`}
+            alt={`${property.title} - ${property.propertyType} in ${property.location.city}`}
             loading="lazy"
             width={400}
             height={260}

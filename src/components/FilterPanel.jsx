@@ -13,7 +13,7 @@ export default function FilterPanel({ filters, onChange, onClear, resultCount, l
       <div className="filter-group">
         <label>Listing type</label>
         <select value={filters.listingType} onChange={e => update('listingType', e.target.value)}>
-          <option value="all">All — Buy & Rent</option>
+          <option value="all">All - Buy & Rent</option>
           <option value="sale">For Sale</option>
           <option value="rent">For Rent</option>
         </select>

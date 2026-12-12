@@ -10,7 +10,7 @@ export default function Buy(){
         <div className="buy-head">
           <div className="eyebrow">FOR SALE · {sale.length} {sale.length===1?'PROPERTY':'PROPERTIES'}</div>
           <h1 className="heading-serif">Buy your next home</h1>
-          <p>A curated selection of homes for purchase — from family villas to city penthouses and lakeside retreats. Enquire directly to arrange a private viewing.</p>
+          <p>Homes for purchase - from family villas to city penthouses and lakeside retreats. Enquire directly to arrange a private viewing.</p>
         </div>
 
         <div className="buy-grid-wrap">
