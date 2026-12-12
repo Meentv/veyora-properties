@@ -42,7 +42,7 @@ export default function Navbar() {
             <Scale size={18} />
             {compareCount > 0 && <span className="badge-count gold">{compareCount}</span>}
           </button>
-          <Link to="/contact" className="btn btn-primary btn-sm">Enquire</Link>
+          <Link to="/contact" className="btn btn-gold btn-sm">Enquire</Link>
         </div>
 
         <button className="nav-menu-btn icon-btn" onClick={() => setOpen(v => !v)} aria-label="Open menu" aria-expanded={open}>
