@@ -18,12 +18,3 @@ export function formatPrice(amount, currency) {
     return `${currency} ${Number(amount).toLocaleString()}`
   }
 }
-
-export function formatPriceCompact(amount, currency) {
-  return formatPrice(amount, currency)
-}
-
-export function getCurrencySymbol(currency) {
-  const map = { USD: '$', GBP: '£', EUR: '€', NGN: '₦', AED: 'AED ' }
-  return map[currency] || currency + ' '
-}

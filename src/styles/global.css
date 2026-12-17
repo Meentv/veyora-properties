@@ -20,13 +20,11 @@ img { display: block; max-width: 100%; }
 button { font: inherit; }
 input, select, textarea { font: inherit; }
 
-/* Focus */
 :focus-visible {
   outline: 2px solid var(--color-gold);
   outline-offset: 2px;
 }
 
-/* Reduce motion */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
@@ -34,7 +32,6 @@ input, select, textarea { font: inherit; }
   }
 }
 
-/* Reusable */
 .container {
   max-width: var(--content-max);
   margin: 0 auto;
@@ -47,10 +44,6 @@ input, select, textarea { font: inherit; }
 }
 .section-light {
   background: var(--color-ivory);
-}
-.section-dark {
-  background: var(--color-forest);
-  color: var(--color-white);
 }
 
 .eyebrow {
@@ -67,7 +60,6 @@ input, select, textarea { font: inherit; }
   line-height: 1.15;
   color: var(--color-forest);
 }
-.heading-serif-light { color: var(--color-white); }
 
 .btn {
   display: inline-flex;
@@ -86,13 +78,13 @@ input, select, textarea { font: inherit; }
 }
 .btn-primary {
   background: var(--color-forest);
-  color: #FFFFFF;
+  color: var(--color-bg);
   border-color: var(--color-forest);
 }
 .btn-primary:hover { background: var(--color-forest-light); }
 .btn-gold {
   background: var(--color-gold);
-  color: #FFFFFF;
+  color: var(--color-bg);
   border-color: var(--color-gold);
 }
 .btn-gold:hover { background: var(--color-gold-dark); border-color: var(--color-gold-dark); }
@@ -124,33 +116,3 @@ input, select, textarea { font: inherit; }
 .badge-rent { background: var(--color-gold); color: var(--color-white); }
 .badge-available { background: #e6f4ea; color: #1a6b4a; }
 .badge-reserved { background: #fef3c7; color: #92400e; }
-
-.sample-notice {
-  background: #fffbeb;
-  border: 1px solid #fde68a;
-  color: #92400e;
-  padding: 10px 14px;
-  border-radius: var(--radius-sm);
-  font-size: 13px;
-  display: flex;
-  gap: 10px;
-  align-items: flex-start;
-}
-.sample-notice strong { font-weight: 700; }
-
-.skeleton {
-  background: linear-gradient(90deg, #eee 25%, #f5f5f5 50%, #eee 75%);
-  background-size: 200% 100%;
-  animation: shimmer 1.2s infinite;
-  border-radius: var(--radius-sm);
-}
-@keyframes shimmer {
-  0% { background-position: 200% 0; }
-  100% { background-position: -200% 0; }
-}
-
-.visually-hidden {
-  position: absolute; width: 1px; height: 1px;
-  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%);
-  white-space: nowrap;
-}

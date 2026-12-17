@@ -1,16 +1,13 @@
-/* Property grid — 8 properties: 4×2 on large desktop, responsive to mobile */
 .properties-grid {
   display: grid;
   gap: 16px;
   grid-template-columns: 1fr;
 }
 
-/* Very small phones: 1 column (320px base) */
 @media (min-width: 360px) {
   .properties-grid { grid-template-columns: repeat(2, 1fr); gap: 14px; }
 }
 
-/* Tablet portrait */
 @media (min-width: 768px) {
   .properties-grid { grid-template-columns: repeat(2, 1fr); gap: 18px; }
 }
@@ -18,7 +15,6 @@
   .properties-grid { grid-template-columns: repeat(3, 1fr); gap: 20px; }
 }
 
-/* Large desktop: 4 columns × 2 rows — the required 8-property layout */
 @media (min-width: 1200px) {
   .properties-grid { grid-template-columns: repeat(4, 1fr); }
 }
@@ -26,7 +22,6 @@
   .properties-grid { grid-template-columns: repeat(4, 1fr); gap: 22px; }
 }
 
-/* Navbar: mobile-first — hamburger only on phone, hidden on PC */
 .nav-links { display: none !important; }
 .nav-actions-desktop { display: none !important; }
 .nav-menu-btn { display: inline-flex !important; }
@@ -38,7 +33,6 @@
   .mobile-drawer { display: none !important; }
 }
 
-/* Home hero — stack on mobile */
 .hero-grid {
   display: grid;
   gap: 24px;
@@ -50,7 +44,6 @@
   .hero-grid { gap: 18px; }
 }
 
-/* Details layout */
 .details-grid {
   display: grid;
   gap: 32px;
@@ -59,7 +52,6 @@
   .details-grid { grid-template-columns: 1.65fr 0.85fr; }
 }
 
-/* Footer */
 .footer-grid {
   display: grid;
   gap: 32px;
@@ -69,7 +61,6 @@
   .footer-grid { grid-template-columns: 1.4fr 1fr 1fr 1fr; }
 }
 
-/* Filter layout */
 .filter-layout {
   display: grid;
   gap: 24px;
@@ -79,21 +70,17 @@
   .filter-layout { grid-template-columns: 280px 1fr; }
 }
 
-/* About stats */
 .stats-grid { display: grid; grid-template-columns: repeat(2,1fr); gap:16px; }
 @media (min-width: 700px) { .stats-grid { grid-template-columns: repeat(4,1fr); } }
 
-/* Two col */
 .two-col { display:grid; gap:24px; }
 @media (min-width: 800px) { .two-col { grid-template-columns: 1fr 1fr; } }
 
-/* Prevent horizontal overflow everywhere */
 html, body { overflow-x: hidden; }
 .container { min-width: 0; }
 .properties-grid, .hero-grid, .details-grid, .footer-grid,
 .filter-layout, .stats-grid, .two-col { min-width: 0; }
 
-/* Safe-area & touch */
 html { padding-left: env(safe-area-inset-left); padding-right: env(safe-area-inset-right); }
 img, video { max-width: 100%; height: auto; }
 .btn, .icon-btn, .nav-link, .mobile-drawer a, .filter-panel select, .filter-panel input { min-height: 44px; }
@@ -102,18 +89,15 @@ img, video { max-width: 100%; height: auto; }
   .section { padding: 28px 0; }
 }
 
-/* Responsive typography */
 h1 { font-size: clamp(26px, 5vw, 42px); }
 h2 { font-size: clamp(20px, 3.5vw, 28px); }
 h3 { font-size: clamp(16px, 2.5vw, 20px); }
 
-/* Cards — ensure no overflow on mobile */
 .pcard, .cat-card, .why-card, .cta-card, .contact-card, .enquiry-card {
   min-width: 0;
   overflow-wrap: break-word;
 }
 
-/* Filter panel — mobile drawer behavior */
 @media (max-width: 979px) {
   .filter-panel { position: static; }
   .filter-layout { gap: 16px; }
@@ -121,8 +105,6 @@ h3 { font-size: clamp(16px, 2.5vw, 20px); }
   .head-search { max-width: none; min-width: 0; width: 100%; }
 }
 
-/* Gallery thumbs — horizontal scroll with edge fade on mobile */
 .gallery-thumbs, .lb-thumbs { -webkit-overflow-scrolling: touch; }
 
-/* Tables may need horizontal scroll on mobile */
 .compare-table-wrap, .specs-table { overflow-x: auto; -webkit-overflow-scrolling: touch; }

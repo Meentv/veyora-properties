@@ -12,7 +12,7 @@ export default function SearchBar({ value, onChange, placeholder }) {
         aria-label="Search properties"
       />
       {value && (
-        <button className="searchbar-clear" onClick={() => onChange('')} aria-label="Clear search">
+        <button type="button" className="searchbar-clear" onClick={() => onChange('')} aria-label="Clear search">
           <X size={16}/>
         </button>
       )}
