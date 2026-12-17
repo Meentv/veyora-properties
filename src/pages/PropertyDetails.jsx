@@ -310,8 +310,8 @@ export default function PropertyDetails() {
         .floorplan-grid { display:grid; grid-template-columns: 1.6fr 1fr; gap:8px; }
         @media(max-width: 520px){ .floorplan-grid { grid-template-columns: 1fr; } }
         .fp-room { background: var(--color-card); border:1px solid var(--color-border); border-radius:8px; padding:12px; display:flex; flex-direction:column; gap:4px; min-height:68px; min-width: 0; }
-        .fp-room.living { grid-row: span 1; background: var(--color-forest); color: white; border-color: var(--color-forest); }
-        .fp-room.living span, .fp-room.living small { color: white; }
+        .fp-room.living { grid-row: span 1; background: var(--color-forest); color: var(--color-bg); border-color: var(--color-forest); }
+        .fp-room.living span, .fp-room.living small { color: var(--color-bg); }
         .fp-room span { font-weight:600; font-size:13px; color: var(--color-forest); }
         .fp-room small { font-size:11px; color: var(--color-muted); }
         .floorplan-note { font-size:11px; color: var(--color-muted); text-align:center; margin-top:10px; line-height: 1.4; padding: 0 4px; }

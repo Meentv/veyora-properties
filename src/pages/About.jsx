@@ -62,9 +62,9 @@ export default function About(){
         .value-card h3 { margin:10px 0 6px; color: var(--color-forest); font-size:15px; }
         .value-card p { margin:0; color: var(--color-muted); font-size:13px; line-height:1.6; }
         .value-card svg { color: var(--color-gold); }
-        .cta-strip { margin-top:22px; background: var(--color-forest); color:white; border-radius:16px; padding:18px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
-        .cta-strip h3 { margin:0 0 4px; font-family: var(--font-serif); color:white; }
-        .cta-strip p { margin:0; color:#c9d6d4; font-size:13px; }
+        .cta-strip { margin-top:22px; background: var(--color-forest); color: var(--color-bg); border-radius:16px; padding:18px; display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+        .cta-strip h3 { margin:0 0 4px; font-family: var(--font-serif); color: var(--color-bg); }
+        .cta-strip p { margin:0; color: var(--color-bg); font-size:13px; }
       `}</style>
     </div>
   )

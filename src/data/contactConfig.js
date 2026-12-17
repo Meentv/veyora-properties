@@ -23,7 +23,3 @@ export const contactConfig = {
   mapProvider: '',
   mapEmbedUrl: ''
 }
-
-export const isContactConfigured = () => {
-  return Boolean(contactConfig.phoneE164 || contactConfig.email || contactConfig.whatsappNumber)
-}
